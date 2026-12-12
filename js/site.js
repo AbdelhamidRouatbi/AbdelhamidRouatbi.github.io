@@ -16,7 +16,7 @@ const Site = (() => {
     ];
 
     const THEME_KEY = 'theme';     // localStorage key, shared with the snippet in each page's <head>
-    const DEFAULT_THEME = 'dark';  // used until the visitor picks one
+    const DEFAULT_THEME = 'light';  // used until the visitor picks one
 
     // ------------------------------------------------------------ helpers
     const esc = value => String(value ?? '')
