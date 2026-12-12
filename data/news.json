@@ -1,0 +1,25 @@
+{
+    "show": false,
+    "news": [
+        {
+            "date": "Nov 2026",
+            "content": "Presented <em>Towards a Faithful Stochastic Model for Brain Digital Twins</em> at <strong>MEDES 2026</strong> in A Coruña, Spain."
+        },
+        {
+            "date": "Oct 2026",
+            "content": "Our paper <em>Breaking Models to Test the Judge</em> was published at <strong>MODELS 2026</strong> in Málaga, Spain."
+        },
+        {
+            "date": "2026",
+            "content": "Presented <em>Modélisation stochastique de neurones biologiques : une comparaison en DEVS</em> at <strong>JFMS 2026</strong> in Marseille, France."
+        },
+        {
+            "date": "Oct 2025",
+            "content": "Presented <em>DTChecker</em> at the <strong>MODELS 2025</strong> Companion in Grand Rapids, MI, USA."
+        },
+        {
+            "date": "Fall 2025",
+            "content": "Started my M.Sc. in Computer Science at Université de Montréal and began working as a teaching assistant at DIRO."
+        }
+    ]
+}

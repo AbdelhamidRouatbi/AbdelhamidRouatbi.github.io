@@ -1,0 +1,61 @@
+{
+    "name": "Abdelhamid Rouatbi",
+    "credentials": "",
+    "title": "M.Sc. Student in Computer Science",
+    "affiliation": "GEODES Lab, DIRO, Université de Montréal",
+    "tagline": [
+        "Modeling and Simulation",
+        "Digital Twins",
+        "Model-Driven Engineering"
+    ],
+    "bio": [
+        "I am a master's student at <a href=\"https://geodes.iro.umontreal.ca/\" target=\"_blank\" rel=\"noopener\">GEODES</a>, the software engineering research lab at Université de Montréal, working with Prof. <a href=\"https://www.iro.umontreal.ca/~syriani/\" target=\"_blank\" rel=\"noopener\">Eugene Syriani</a> and <a href=\"https://alexandremuzy.com/\" target=\"_blank\" rel=\"noopener\">Alexandre Muzy</a> on the stochastic modeling and simulation of brain electrical activity. I have also worked on requirements monitoring for digital twins and on validating LLM-as-a-judge for software models.",
+        "In 2024, I graduated as a software engineer from the National School of Engineers of Tunis, where I was particularly interested in software modeling and microservice architectures.",
+        "I plan to start a Ph.D. in summer 2027."
+    ],
+    "photo": "assets/images/profile.jpg",
+    "cv": "",
+    "email": {
+        "user": "abdelhamid.rouatbi",
+        "domain": "umontreal.ca"
+    },
+    "location": "Montréal, QC, Canada",
+    "publicationName": "Rouatbi",
+    "socialLinks": [
+        {
+            "platform": "github",
+            "label": "GitHub",
+            "url": "https://github.com/AbdelhamidRouatbi"
+        },
+        {
+            "platform": "scholar",
+            "label": "Google Scholar",
+            "url": "https://scholar.google.ca/citations?user=eBmTKCoAAAAJ"
+        },
+        {
+            "platform": "orcid",
+            "label": "ORCID",
+            "url": "https://orcid.org/0009-0007-1617-6827"
+        },
+        {
+            "platform": "linkedin",
+            "label": "LinkedIn",
+            "url": "https://www.linkedin.com/in/abdelhamid-rouatbi/"
+        },
+        {
+            "platform": "x",
+            "label": "X",
+            "url": ""
+        },
+        {
+            "platform": "bluesky",
+            "label": "Bluesky",
+            "url": ""
+        }
+    ],
+    "researchInterests": [
+        "Modeling and Simulation",
+        "Digital Twins",
+        "Model-Driven Engineering"
+    ]
+}

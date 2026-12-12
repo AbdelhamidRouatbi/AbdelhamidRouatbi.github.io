@@ -1,0 +1,80 @@
+% =============================================================================
+% Publications, shown on publications.html (grouped by year, newest first).
+%
+% Paste entries straight from Google Scholar, DBLP or a DOI page, then delete
+% the two placeholder entries below.
+%
+% Your own name is shown in bold: set "publicationName" in data/profile.json to
+% your last name exactly as it is written in the author fields here.
+%
+% The entry type decides the filter button:
+%   article -> Journal           inproceedings -> Conference
+%   phdthesis / mastersthesis -> Thesis
+%   misc / unpublished / techreport, or anything on arXiv -> Preprint
+%
+% Extra fields the website understands (other BibTeX tools ignore them):
+%   category = {workshop}        override the filter (any word makes a new button)
+%   venue    = {...}             text shown instead of journal / booktitle
+%   status   = {Under Review}    badge above the title
+%   award    = {Best Paper}      award badge above the title
+%   note     = {...}             small text after the venue
+%   abstract = {...}             adds an "Abstract" toggle; a link inside it is
+%                                written \href{https://...}{link text}
+%   pdf, code, slides, video,    buttons under the entry
+%   url, doi (pdf can be a file
+%                                in assets/papers/, e.g. assets/papers/x.pdf)
+%   selected = {true}            also show it on the home page
+%
+% Mark equal contribution with * after a name: {Doe, Jane*}
+% Lines starting with % are ignored.
+% =============================================================================
+
+% ----------------------------------------------------------------------- 2026
+
+@inproceedings{rouatbi2026faithful,
+  title         = {Towards a Faithful Stochastic Model for Brain Digital Twins},
+  author        = {Rouatbi, Abdelhamid and Muzy, Alexandre and Syriani, Eugene},
+  booktitle     = {18th International Conference on Management of Digital EcoSystems (MEDES 2026)},
+  note          = {Preprint: arXiv:2609.13973},
+  year          = {2026},
+  url           = {https://arxiv.org/abs/2609.13973},
+  pdf           = {https://arxiv.org/pdf/2609.13973},
+  doi           = {10.48550/arXiv.2609.13973},
+  abstract      = {Twinning the brain means reproducing its electrical activity with fidelity. This activity arises from many neuronal mechanisms across several scales, from a single neuron to whole brain regions. Current large initiatives rely on models that each capture only a few of these mechanisms. Some act at the scale of a single neuron, others at the scale of neuronal populations. No single model captures both scales with fidelity. We propose a new stochastic model, based on a combination of Random Neural Networks and Markov-Modulated Poisson Processes, that would improve the fidelity of a brain digital twin. We map the model to the Discrete Event System Specification. This yields an initial executable simulation model suitable for incorporation into a brain digital twin.},
+  selected      = {true}
+}
+
+@inproceedings{rouatbi2026jfms,
+  title     = {Modélisation stochastique de neurones biologiques : une comparaison en {DEVS}},
+  author    = {Rouatbi, Abdelhamid and Muzy, Alexandre and Syriani, Eugene},
+  booktitle = {JFMS 2026 : 6èmes Journées Francophones de la Modélisation et de la Simulation},
+  year      = {2026},
+  abstract  = {L’activité électrique des neurones biologiques présente une variabilité qui peut être représentée par différents modèles stochastiques. La spécification de systèmes à événements discrets (DEVS) fournit un cadre formel dans lequel les potentiels électriques peuvent être représentés comme des événements discrets. Plusieurs modèles stochastiques peuvent ainsi être exprimés en DEVS, qui constitue alors un formalisme commun pour les comparer. Aucun modèle n’offrant une représentation universelle de l’activité neuronale, nous les comparons sur cette base selon leur expressivité biologique et leurs limites.}
+}
+
+@inproceedings{delcourt2026breaking,
+  title     = {Breaking Models to Test the Judge: A Mutation Testing Approach for Semantic Evaluators of Domain Class Diagrams},
+  author    = {Delcourt, Kevin and Ben Chaaben, Meriem and Rouatbi, Abdelhamid and Marchezan, Luciano and Sahraoui, Houari},
+  booktitle = {Proceedings of the ACM/IEEE 29th International Conference on Model Driven Engineering Languages and Systems (MODELS '26)},
+  publisher = {ACM},
+  pages     = {400--406},
+  year      = {2026},
+  doi       = {10.1145/3822455.3838768},
+  abstract  = {In software engineering, many semantic modeling tasks lack a unique ground truth, as human judgments are both costly and subjective. This paper explores mutation testing as a scalable alternative for evaluating semantic judges (e.g., LLM-based) of models. We propose a mutation testing approach in which controlled semantic defects are injected into domain class diagrams. Starting from pairs of PlantUML class diagrams and textual system descriptions, we apply mutation operators (e.g., removing a class) to generate faulty variants. A candidate judge is then evaluated based on its ability to detect the injected defects. We define 11 mutation operators for the task of comparing a domain class diagram against a textual description and evaluate the proposed approach against a conventional manual assessment of judgment validity. Across six judge configurations (three LLMs and two prompt variants), the automated mutation testing approach is largely consistent with the manual assessment in identifying the better-performing configurations. The results suggest that mutation testing may serve as a scalable proxy for analyzing semantic judges.},
+  selected  = {true}
+}
+
+% ----------------------------------------------------------------------- 2025
+
+@inproceedings{rouatbi2025dtchecker,
+  title     = {{DTChecker}: A Real-Time Signal Monitoring and Property Specification Tool for Digital Twins},
+  author    = {Rouatbi, Abdelhamid and Syriani, Eugene and Oakes, Bentley},
+  booktitle = {ACM/IEEE 28th International Conference on Model Driven Engineering Languages and Systems Companion (MODELS-C '25)},
+  publisher = {IEEE},
+  pages     = {84--88},
+  year      = {2025},
+  doi       = {10.1109/MODELS-C68889.2025.00020},
+  video     = {https://youtu.be/elyhSOiGuc4},
+  abstract  = {Specifying and monitoring temporal requirements in Digital Twin (DT) systems is challenging, as writing formal specifications in temporal logic is often complex and inaccessible to domain experts. This typically necessitates close collaboration with software engineers, introducing communication overhead and slowing development. We present DTChecker, a reusable, self-contained monitoring tool for DT systems built on RabbitMQ-based architectures. The tool enables domain experts to write temporal specifications in a browser-based editor with language server support. These specifications are automatically translated into Signal Temporal Logic (STL) formulas and evaluated in real time on data streams from sensors or services. Robustness scores are streamed to a front-end dashboard to visualize how well the system satisfies the specified requirements over time. This enables domain experts to write and verify temporal properties easily, thereby improving the real-time monitoring of the DT. We demonstrate the tool through integration with an open-source incubator DT case study. \href{https://youtu.be/elyhSOiGuc4}{Video demonstration}.},
+  selected  = {true}
+}

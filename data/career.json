@@ -1,0 +1,53 @@
+{
+    "experience": [
+        {
+            "position": "Master's Researcher",
+            "organization": "GEODES Software Engineering Lab, Université de Montréal",
+            "period": "2025 – Present",
+            "location": "Montréal, QC, Canada",
+            "description": "I am developing a stochastic discrete-event model for the simulation of neural spiking activity. The model supports behaviors such as spike emission, excitatory and inhibitory connectivity, bursting, and synchronized activity. The goal is to have a stochastic model that captures the various patterns of the electrical activity in the brain."
+        },
+        {
+            "position": "Research Intern (Mitacs Globalink)",
+            "organization": "GEODES Software Engineering Lab, Université de Montréal",
+            "period": "Summer 2024",
+            "location": "Montréal, QC, Canada",
+            "description": "I worked on ReLiS, a tool for conducting systematic literature reviews. I improved the flexibility of screening phases by supporting both shared and phase-specific configurations. I also redesigned the existing textual DSL into a graphical DSL."
+        },
+        {
+            "position": "Software Engineering Intern",
+            "organization": "BFI Group",
+            "period": "Summer 2023",
+            "location": "Tunis, Tunisia",
+            "description": "I collaborated with another intern to build a log-monitoring dashboard that helps developers quickly debug Java applications and filter Log4j2 log messages. We used SQLite for its full-text search features and implemented pagination to have a responsive web interface."
+        }
+    ],
+    "education": [
+        {
+            "degree": "M.Sc. in Computer Science",
+            "institution": "Université de Montréal (DIRO)",
+            "period": "2025 – Present (expected April 2027)",
+            "location": "Montréal, QC, Canada",
+            "advisors": "Prof. Eugene Syriani (GEODES) and Alexandre Muzy (CNRS)",
+            "details": [
+                "GPA: 4.06 / 4.3"
+            ]
+        },
+        {
+            "degree": "Software Engineering Degree",
+            "institution": "École Nationale d'Ingénieurs de Tunis (ENIT)",
+            "period": "2021 – 2024",
+            "location": "Tunis, Tunisia",
+            "advisors": "",
+            "details": []
+        },
+        {
+            "degree": "Preparatory Cycle for Engineering Studies (Mathematics and Physics)",
+            "institution": "Faculty of Sciences of Tunis",
+            "period": "2019 – 2021",
+            "location": "Tunis, Tunisia",
+            "advisors": "",
+            "details": []
+        }
+    ]
+}

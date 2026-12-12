@@ -1,0 +1,46 @@
+{
+    "awards": [
+        {
+            "name": "Bourse d'excellence du DIRO",
+            "organization": "Université de Montréal (DIRO)",
+            "year": "Autumn 2026 – Winter 2027",
+            "amount": "",
+            "description": ""
+        },
+        {
+            "name": "Bourse de rayonnement du DIRO",
+            "organization": "Université de Montréal (DIRO)",
+            "year": "Autumn 2026",
+            "amount": "",
+            "description": ""
+        },
+        {
+            "name": "Bourse d'excellence du DIRO",
+            "organization": "Université de Montréal (DIRO)",
+            "year": "Autumn 2025 – Winter 2026",
+            "amount": "",
+            "description": ""
+        },
+        {
+            "name": "Bourse de rayonnement du DIRO",
+            "organization": "Université de Montréal (DIRO)",
+            "year": "Autumn 2025",
+            "amount": "",
+            "description": ""
+        },
+        {
+            "name": "Bourse de fin de maîtrise",
+            "organization": "Université de Montréal",
+            "year": "Summer 2025 – Autumn 2026",
+            "amount": "",
+            "description": ""
+        },
+        {
+            "name": "Mitacs Globalink Graduate Fellowship",
+            "organization": "Mitacs",
+            "year": "2025",
+            "amount": "",
+            "description": ""
+        }
+    ]
+}

@@ -1,0 +1,57 @@
+{
+    "teachingIntro": "I have been a teaching assistant for several programming and software engineering courses, where I mainly led demonstrations and lab sessions for students.",
+    "teaching": [
+        {
+            "term": "Autumn 2026",
+            "role": "Teaching Assistant",
+            "title": "Software Analysis and Design (IFT3911)",
+            "institution": "Université de Montréal (DIRO)",
+            "description": "",
+            "link": ""
+        },
+        {
+            "term": "Winter 2026",
+            "role": "Teaching Assistant",
+            "title": "Programming 2 (IFT1025)",
+            "institution": "Université de Montréal (DIRO)",
+            "description": "",
+            "link": ""
+        },
+        {
+            "term": "Winter 2026",
+            "role": "Teaching Assistant",
+            "title": "Software Analysis and Design (IFT3911)",
+            "institution": "Université de Montréal (DIRO)",
+            "description": "",
+            "link": ""
+        },
+        {
+            "term": "Autumn 2025",
+            "role": "Teaching Assistant",
+            "title": "Software Engineering (IFT2255)",
+            "institution": "Université de Montréal (DIRO)",
+            "description": "",
+            "link": ""
+        }
+    ],
+    "talks": [
+        {
+            "year": "2026",
+            "title": "Towards a Faithful Stochastic Model for Brain Digital Twins",
+            "venue": "MEDES 2026, 18th International Conference on Management of Digital EcoSystems, A Coruña, Spain",
+            "link": "https://arxiv.org/abs/2609.13973"
+        },
+        {
+            "year": "2026",
+            "title": "Modélisation stochastique de neurones biologiques : une comparaison en DEVS",
+            "venue": "JFMS 2026, 6èmes Journées Francophones de la Modélisation et de la Simulation, Marseille, France",
+            "link": ""
+        },
+        {
+            "year": "2025",
+            "title": "DTChecker: A Real-Time Signal Monitoring and Property Specification Tool for Digital Twins",
+            "venue": "MODELS 2025 Companion (MODELS-C), Grand Rapids, MI, USA",
+            "link": "https://doi.org/10.1109/MODELS-C68889.2025.00020"
+        }
+    ]
+}

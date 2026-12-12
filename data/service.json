@@ -1,0 +1,63 @@
+{
+    "sections": [
+        {
+            "title": "Mentoring",
+            "entries": [
+                {
+                    "year": "Summer 2026",
+                    "items": [
+                        "I mentored a student for an academic project on the development of a Python infrastructure for stochastic discrete-event simulations. It provides reproducible random streams and statistical validation of stochastic models."
+                    ]
+                },
+                {
+                    "year": "Summer 2025",
+                    "items": [
+                        "Mitacs Globalink mentor: I supported international research interns at Université de Montréal, helping them settle in Canada and adapt to campus life, checking in with them every week, and organizing social events."
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Outreach",
+            "entries": [
+                {
+                    "year": "Autumn 2025",
+                    "items": [
+                        "Helped organize and present workshop sessions for professors of the Faculty of Science of Université de Montréal to foster discussion on the role of AI in education and to help raise awareness and sharpen critical thinking."
+                    ]
+                },
+                {
+                    "year": "Winter 2025",
+                    "items": [
+                        "Collaborated with the Department of Education Sciences to develop a platform that helps raise awareness of the role of AI in education through interactive storytelling scenarios for cégep professors."
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Student volunteering",
+            "entries": [
+                {
+                    "year": "Autumn 2025",
+                    "items": [
+                        "ACM/IEEE 28th International Conference on Model Driven Engineering Languages and Systems (MODELS 2025), Grand Rapids, Michigan, USA"
+                    ]
+                },
+                {
+                    "year": "Winter 2025",
+                    "items": [
+                        "Journée de la recherche du DIRO (1st edition), Université de Montréal"
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Program committees",
+            "entries": []
+        },
+        {
+            "title": "Reviewing",
+            "entries": []
+        }
+    ]
+}
