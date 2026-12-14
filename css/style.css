@@ -45,6 +45,13 @@
     --shadow:      0 1px 2px rgb(87 82 121 / .08);
 }
 
+/* No colour transitions until the page has been shown once (site.js adds
+   .theme-ready). Without this, a tab opened in the background can animate
+   from the fallback colours to the saved theme when you switch to it. */
+html:not(.theme-ready) *, html:not(.theme-ready) *::before, html:not(.theme-ready) *::after { transition: none !important; }
+
+html { background: var(--bg); }
+
 /* ========================================================================= */
 
 *, *::before, *::after { box-sizing: border-box; }

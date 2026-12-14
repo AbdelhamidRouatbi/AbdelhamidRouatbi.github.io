@@ -141,6 +141,11 @@ const Site = (() => {
             </div>`;
     }
 
+    // Turn colour transitions on only after the page has been painted with the
+    // right theme. requestAnimationFrame waits while the tab is in the background.
+    requestAnimationFrame(() => requestAnimationFrame(() =>
+        document.documentElement.classList.add('theme-ready')));
+
     document.addEventListener('DOMContentLoaded', async () => {
         try {
             const p = await profile;
